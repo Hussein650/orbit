@@ -1,0 +1,1 @@
+export const link = (hash) => `${import.meta.env.BASE_URL}${hash}`;

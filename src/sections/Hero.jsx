@@ -2,6 +2,8 @@ import { useLang } from "@/i18n/LanguageProvider";
 import { Button } from "@/components/ui/button";
 import OrbCanvas from "@/components/OrbCanvas";
 import Reveal from "@/components/Reveal";
+import { link } from "@/lib/paths";
+
 export default function Hero() {
     const { t } = useLang();
     return (<section className="hero-bg relative flex items-center overflow-hidden">
@@ -15,8 +17,8 @@ export default function Hero() {
           {t.hero.sub}
         </Reveal>
         <Reveal className="flex flex-wrap gap-3.5">
-          <Button asChild><a href="/#work">{t.hero.cta1}</a></Button>
-          <Button asChild variant="ghost"><a href="/#contact">{t.hero.cta2}</a></Button>
+          <Button asChild><a href={link("/#work")}>{t.hero.cta1}</a></Button>
+          <Button asChild variant="ghost"><a href={link("/#contact")}>{t.hero.cta2}</a></Button>
         </Reveal>
       </div>
     </section>);

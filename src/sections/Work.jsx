@@ -2,6 +2,8 @@ import { useLang } from "@/i18n/LanguageProvider";
 import Reveal from "@/components/Reveal";
 import { cn } from "@/lib/utils";
 import { visuals } from "./ProjectVisuals";
+import { link } from "@/lib/paths";
+
 export default function Work() {
     const { t } = useLang();
     return (<section id="work" className="pb-[clamp(80px,13vw,170px)]">
@@ -20,7 +22,7 @@ export default function Work() {
                   <small className="text-[.85rem] text-tq">{p.cat}</small>
                   <h3 className="m-0 text-[clamp(1.6rem,3vw,2.4rem)] font-bold tracking-[-.02em]">{p.title}</h3>
                   <p className="lh-ar m-0 max-w-[26em] text-mut">{p.text}</p>
-                  <a href="/#contact" className="mt-2.5 inline-flex gap-2.5 self-start border-b border-tq pb-1 font-medium transition-[gap,color] duration-300 hover:gap-[18px] hover:text-tq">
+                  <a href={link("/#contact")} className="mt-2.5 inline-flex gap-2.5 self-start border-b border-tq pb-1 font-medium transition-[gap,color] duration-300 hover:gap-[18px] hover:text-tq">
                     <span>{t.work.view}</span>
                     <i aria-hidden="true" className="inline-block not-italic rtl:scale-x-[-1]">→</i>
                   </a>

@@ -6,8 +6,8 @@ import { FacebookIcon, GithubIcon, InstagramIcon, KhamsatIcon, LinkedinIcon, Wha
 export const SITE = {
     name: "Orbit",
     email: "hello@orbit.tech",
-    whatsappNumber: "CHANGE_ME",
-    facebook: "https://facebook.com/CHANGE_ME",
+    whatsappNumber: "0112304780",
+    facebook: "https://facebook.com/profile.php?id=61596786068881",
     khamsat: "https://khamsat.com/user/CHANGE_ME",
     linkedin: "#",
     x: "#",

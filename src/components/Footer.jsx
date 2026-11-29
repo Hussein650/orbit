@@ -4,15 +4,17 @@ import { SITE, SOCIALS, WHATSAPP_URL } from "@/config/site";
 import { WhatsAppIcon, KhamsatIcon } from "@/components/BrandIcons";
 import { Button } from "@/components/ui/button";
 import Logo from "@/components/Logo";
+import { link } from "@/lib/paths";
+
 const chip = "grid h-9 w-9 shrink-0 place-items-center rounded-full border border-line bg-white/[.03] text-tq transition-all duration-300 group-hover:border-tq/60 group-hover:bg-tq/10";
 export default function Footer() {
     const { t } = useLang();
     const f = t.footer;
     const nav = [
-        { href: "/#home", label: t.nav.home },
-        { href: "/#services", label: t.nav.services },
-        { href: "/#work", label: t.nav.work },
-        { href: "/#about", label: t.nav.about },
+        { href: link("/#home"), label: t.nav.home },
+        { href: link("/#services"), label: t.nav.services },
+        { href: link("/#work"), label: t.nav.work },
+        { href: link("/#about"), label: t.nav.about },
     ];
     const contacts = [
         { href: `mailto:${SITE.email}`, label: SITE.email, ltr: true, icon: <Mail size={16}/>, external: false },
